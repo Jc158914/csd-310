@@ -1,0 +1,24 @@
+
+{
+    "first_name": "John",
+    "last_name": "Smith",
+    "birthdate": "1996-05-15",
+    "roles": [
+        {
+            "role": "Administrator"
+        },
+        {
+            "role": "Editor"
+        }
+    ],
+    "dependents": [
+        {
+            "first_name": "Emma",
+            "last_name": "Smith"
+        },
+        {
+            "first_name": "James",
+            "last_name": "Smith"
+        }
+    ]
+}
